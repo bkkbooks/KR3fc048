@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二廉即二乘方三廉即三乘方四廉即四乘方五廉即五乘方六廉即六乘方七廉即七乘方八廉即八乘方九廉即九乘方測圓海鏡之式實在下隅在上諸乘之位了然益古演段與數學九章皆實在上隅在下自隅起算上達於方以便與實相消故也隅遞加至方逐位相生九入則是九乘八入則是八乘相入相生之間精甚亦簡甚也假如積九隅一開一乘方得幾何答曰得三商實隅
+  hash: sha256:c56259906318fe4ca097c36f5b2f040c1e7f1c7bd7e2f33363f153e7c2da4f85
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:8e4dec7277df8cd1b0b837e8fd7e08c5686ad1ba0880abedcd3a84ad4181c62d

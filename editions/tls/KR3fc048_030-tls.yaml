@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/30
+seq: 30
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 正方亦隨層數而增故相消之餘皆在正方也假如積十二從方十九益廉二益隅一開二乘方得幾何答曰得三商正實負方正廉負隅負假如積四十九萬三千六百八從方四十七萬二千九百二十六第一益廉第二益廉第三益廉第四益廉第五益廉第六益廉第七益廉第八益廉
+  hash: sha256:ef580e7ff345a87204a9a99fd8aabd2eee28d20ae27c56123b84d893998b5f56
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:7a1c4dc7480a5f491901295f3a36434871a15449701beb910cc69e17f63e5214

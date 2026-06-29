@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/19
+seq: 19
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:fcbcbea43e1b400a94dbc37135fc037b1d32486e9ab4717f321f32bbece80b36

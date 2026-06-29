@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/28
+seq: 28
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 負正負負負負負負負負負正負負負負負負負負負式六右正在方與實廉隅皆異名實廉隅皆同名隅而上同名相入至正方異名相消消餘必在正方仍得正與負實異名相消而盡其消餘必在正方者正方旣是和數則其數已足包括諸廉及隅與實在內如立方商數二在負廉爲一在正方則爲二在負隅爲一在負廉爲三在正方則爲九以九視三視一多已數倍任下之相生相入其勢皆足以有餘雖至九乘方負隅負廉相生者遞有九層而
+  hash: sha256:77ba1d2b5d21362c750c72c5467ecebec0bfc3e0fce16dbb17a5fed4af05fed9
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:4dcb1c18bfc5840767589fea1e22abb8ab58b72ee51b201d866636dc987e4881

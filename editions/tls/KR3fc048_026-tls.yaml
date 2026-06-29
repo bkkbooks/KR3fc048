@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/26
+seq: 26
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 負正負正負負正負負負正負負負負正負負負負負正負負負負負負正負負負負負負負正負負負負負負負
+  hash: sha256:c9ffbf5381cb0df895364c00be32188a63a2904175c8534a048cab203705b6db
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:f6f2477b43c94f7b25c6db89615eb58e06d491a57b68599598223273ce4e7019

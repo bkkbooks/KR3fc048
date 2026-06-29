@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/94
+seq: 94
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 益古演段第二十四問消得積一千四百四十九從方一百八益隅一個七分半倒積倒從開平方
+  hash: sha256:92db949efd8f210d7531de270d215a7138d58f5ba75544bf26c474cab14402bc
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:c419124ebcca66c3f3b0c20247b7df0babea2c699cbb27dc0bea08c064084003

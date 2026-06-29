@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/32
+seq: 32
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 益隅皆一開九乘方得幾何答曰得四
+  hash: sha256:4774cf80b45cb0b125dc4ae803c17f3f965bb7c24f819dd4ec4e253495376453
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:3d86f0c15f3fc13eb4a82797639035d6df9bf2a24c6e01fb9ebbaf7988173eff

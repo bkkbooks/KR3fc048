@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/77
+seq: 77
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 甲乙初商小于甲丁益方相消餘乙丁以初商乘之為寅壬乙丁在積外加入子丑丁丙積數內成子丑丙乙寅壬形為次商實測圓海鏡大股第九草消得積一千八萬從方二十一萬三千六百益廉一千二百從隅一開立方得一百二十翻法在記商正實負方正廉負隅正
+  hash: sha256:bb0c14c64104dfc085fba4339276facc0dd0401c344b42a04731d5756cf8e435
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:e4fb6d850c9a756991a61411e7cefb258ba5553ffd42d0ae994d86140b7e9e04

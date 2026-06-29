@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/114
+seq: 114
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 長六闊仍三分之二欲得其闊仍爲不盡惟又以三乘之則長闊皆六矣大抵三不盡者三倍之則盡六不盡者六倍之則盡九不盡者九倍之則盡由是推之不獨多隅者可用此術卽一隅者用分母再乘可也不獨以分母再乘也卽倍分母幾倍分母幾十倍分母以再乘之可也此二二五之一五者是以六七五乘三之二也故二二五不盡以二二五乘之而盡同一不盡而所謂三分之二所謂二十二分半之一十五分母分子俱實有此數此李氏同體連枝法異於秦氏之連枝法也甘泉徐鳳誥校算
+  hash: sha256:7bd4aecce746190ad87192d6e851aa7b4c248e3b84b0cfebe14366e4c5c1984e
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:c5c2e45c8bdef5353b9f9abe30a55e7c30cf38d58e3070a0ffaf2bf45e50ab73

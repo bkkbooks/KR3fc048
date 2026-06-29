@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/18
+seq: 18
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 假如積五百三十七萬八千一十八又四分方八百四分第一廉空第二廉三十六第三廉空第四廉四百二十第五廉空隅七又五分開六乘方得幾何答曰得六商實方廉廉隅負正負正正
+  hash: sha256:79bb1dbaf14645ae89f625af1b62a407a1e3c5632494f40f3da27a9b079fce40
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:e2a6a88b9f6179432188ab07165818f4fc54aab503f7e9cc98deeeb95f8c3892

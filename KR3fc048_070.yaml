@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/70
+seq: 70
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 小於乙戊丑亥假如積七十二從方二十七益隅一開一乘方得幾何答曰二十四商正實負方正隅負
+  hash: sha256:02a73181f6dd41fd897bb68d308fbb96af194f3f59f691ee99cf2514afa37550
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:8f975fd30112f9d0b6ebd600738f9d9a16dc1ea727387d6c3a885a3554137555

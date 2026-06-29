@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 假如積五百十二隅二開三乘方得幾何答曰得四商實隅假如積五千四百二十萬六千九百八十二隅一
+  hash: sha256:4fd252e5cb877e98c945bf6d3713cabc70322a3cfa9f0b8c7cd72e9e8e9e72ba
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:421b110a2b3eb718ff6b669957ba961a992ed5be88ac6a279105ffcba1a331af

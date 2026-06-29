@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/79
+seq: 79
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又明叀前第十草消得積五億五千三百一十九
+  hash: sha256:e8be6f941d9197514f937022109601cf370d51bfe34a900dd5fc678194fedf54
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:a20271c5a4b63e03eff2f8e7bc937c5f028e39be40403c46c3645eab5e42d454

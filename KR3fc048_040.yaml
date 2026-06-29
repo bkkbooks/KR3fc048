@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/40
+seq: 40
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 假如積三十萬二千九百八十一從方九從上廉五十從下廉九百三十二益隅八開三乘方得幾何答曰得七假如積四千二百四十九從方二千從上廉一百九從下廉十二益隅八開三乘方得幾何答曰得
+  hash: sha256:c35b377a2432fae7c0460be99b8f54de561b3d2449b1daaf194ede074d0d90be
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:e36f445258af04064800db1a64f294f926dde8389e0fc1c9d26fab0942ffb249

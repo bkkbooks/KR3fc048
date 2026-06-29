@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/74
+seq: 74
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 甲乙初商大於甲丁益方相消餘丁乙以初商乘之爲寅壬乙丁在積內減積成子丑丙乙寅壬形爲次商實假如積七十二益方二十一從隅一開一乘方得幾何答曰二十四商正實負方負隅正
+  hash: sha256:f8d71fedb395170a908e887f80a41c0d703033069fdfd2b614b66546792ec649
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:276618c59070f3f09a2b387566cd882eecf0b8d52d3c0d87bba5f23ba0cfb241

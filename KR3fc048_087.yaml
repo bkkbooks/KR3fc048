@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/87
+seq: 87
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又明叀前第二草又法相消得下式五百一十三
+  hash: sha256:f881d9f7f774ec6410bb14cb2194ffda6d7b0ee96ff4d0232ea0fe1b3828bd56
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:a23ba3edf39e8c10552bca842fc52e6d24de7f68874d2f25db0edf602801ca52

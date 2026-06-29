@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/96
+seq: 96
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 得四十二商正實負方正隅負
+  hash: sha256:ee418e5b6bdff545ed7c9087e7ac2f1fbee36b6a080cc789fb5f1e92250e95b8
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:f41b48646b9f9ce1d1bff94d3e4693efe758781d84b0ae4c705e7ab233ae2a97

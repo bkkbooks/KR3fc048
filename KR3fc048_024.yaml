@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/24
+seq: 24
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 從廉第二從廉第三從廉第四從廉第五從廉第六從廉第七從廉第八從廉從隅皆一開九乘方得幾何答曰得五
+  hash: sha256:798101da54e49e4349ddac46e0bf8de0203df8c015a9da05e3fdf2f836fc2f47
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:63b1e12ac81fa2537db9abce1d8e8a537d5e024163e707e7f6d1d334af9a1d4d

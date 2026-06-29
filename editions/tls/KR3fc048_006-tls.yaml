@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 實方廉廉廉廉隅五乘方實方廉廉廉廉廉隅六乘方實方廉廉廉廉廉廉隅七乘方實方廉廉廉廉廉廉廉隅八乘方實方廉廉廉廉廉廉廉廉隅九乘方式一右都式實方實隅實隅實隅實隅實隅實隅實隅實隅實隅式二右開方無從者故諸廉無數而必存其空位者以備商生之遞入也九章開方術云置積爲實借一算步之置積爲實卽此式之實也借一算步之卽此式之隅也有一位卽有一乘故一廉卽一乘方
+  hash: sha256:c966ffa229ea456ffd560f6075416f92f86425afed4109b46e239e78bf2ea6c1
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:1f95df2837aa11468672a43e1cee4082053b2a32d28e6dc3dea4d2afd7ce9f44

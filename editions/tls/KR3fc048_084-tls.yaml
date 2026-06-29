@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/84
+seq: 84
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又明叀前第二草消得積四百六十六萬五千六百從方六十五萬二千三百二十從上廉八千六百四十下廉空益隅一益積開三乘方得一百二十商正實負方負廉負廉空隅正
+  hash: sha256:d2bbba24274db547dbe191168cae036b11d9fe583d6f64ce6a323864e9b646a5
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:ee0432d66a83b9798c119da9362ba33b01e0e5205d22afa634257af05af4f789

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 式三右玲瓏開方式如三乘方帶平方而不帶立方不帶從九乘方帶一乘方三乘方五乘方七乘方而不帶二乘方四乘方六乘方八乘方是也其法皆相生而入之假如積四千二百八十八方空上廉三下廉空隅一開三乘方得幾何答曰得八商實廉隅假如積一十八萬一千四百三十一方空第一廉八第二廉空第三廉三十四第四廉空第五廉二十第六廉空隅二十五開七乘方得幾何答曰得三商實廉廉廉隅
+  hash: sha256:bbacb5f99d7fb02d15c2468605809770c82aef70740b86aba630e00b6d016064
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:a5dbf1c138e8270ea3527cfbf9ba8cece9d3f90c209f9930f3c45e17be0b9104

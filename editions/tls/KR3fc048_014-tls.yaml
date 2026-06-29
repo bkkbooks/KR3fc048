@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/14
+seq: 14
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 實方實隅實方隅實廉隅實方廉隅實廉廉隅實方廉廉隅實廉廉廉隅實方廉廉廉隅實廉廉廉廉隅
+  hash: sha256:a83a123a13ef13fb284981ce49011d25baa71f132fc35cad2a668b634a91f9d8
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:b389e13832f8dedd0336e8deaa431fb68d70b1ca5738c789b5e2055ce8fe40e1

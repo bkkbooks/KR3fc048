@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 百二開五乘方得幾何答曰得九商實隅
+  hash: sha256:fcf75ea9ac4539ceac81158dc83772416fe6ac1d8c4ede3be6df4bea52af4805
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:e07efc3141373a8264f4775f96db9a959c05774b59a06ce61fc47e2862a54755

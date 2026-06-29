@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/72
+seq: 72
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 丙己丙丑益隅己乙丑丁積丙辛初商丙丁從方初商減從方餘辛丁辛丁乘初商為壬子辛丁壬子辛丁大於積相消餘午未辛丑為翻積丑丁為較小於丙辛則壬癸辛丑自大於己乙癸子假如積一百二十益方十九從隅一開一乘方得幾何答曰二十四商正實負方負隅正
+  hash: sha256:3cbfdff02bf212ae200469f2bcdc3e0e9adace26aae82fead1a05e0648e2e513
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:586f556aaead51609e720cf394f9229e2e4581878eac50dbc41345d7d85d7e1b

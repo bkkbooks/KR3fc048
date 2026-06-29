@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/50
+seq: 50
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 商生方加減實上實下法商生隅入方生方入實一乘方初商商生隅入方廉法一變商生隅入廉生廉入方生方入實二乘方初商商生隅入廉生廉入方廉法一變
+  hash: sha256:0305481cbd21bd43f4fd284c80701570cd5b85db4e5e4150e425828752668acc
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:76c2db72613a95a3b631d3af9f69dc44298b884419f934ffcaaaa24300866187

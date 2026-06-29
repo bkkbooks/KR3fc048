@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/81
+seq: 81
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 萬四百益方四千六百四十二萬八千四百八十從上廉一百三十三萬六千三百二十八益下廉一萬五千七百九十二從隅六十三翻法開三乘方得一百二十
+  hash: sha256:49b05ea5c1fcdb6abf13becf79e94ee0ce38ca418f155c4568531a417a1fafdf
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:bb3b788c9baeff5b62d3c872f8d7ecff8c6bc51c473cb7fd9d3ab879d8ef006b

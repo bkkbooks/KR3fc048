@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/102
+seq: 102
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又尖田求積術草云四百六億四千二百五十六萬爲實七十六萬三千二百爲從上廉一爲益隅開玲瓏翻法三乘方步法得八百四十步商正實負方空廉正廉空隅負
+  hash: sha256:0652b249692f6facf87fdcda45a84bac1d9ccc9df5b7ff558dad7e128e8a7062
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:250539bf82c2999546b3654bf0c02b78ac4e60d02e91d24cbc7dc5f9c25d5833

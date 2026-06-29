@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc048/tls/v1/juan/99
+seq: 99
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 秦道古數學九章古池推原法草云一萬一千五百五十二寸為實一百五十二為益方半寸為從隅開投胎平方得三丈六尺六寸四百二十九分寸之四百一十二商正實負方負隅正
+  hash: sha256:122196a5d7ba05ebd6936d50c5809bc9b3652ae5b082d57e102596b346495285
+metadata:
+  title: 開方通釋
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc048.xml
+hash: sha256:4406689271d63a8ced29c1cd70c21cc7006be13b013fc6ea41a708c1ab2e07cc
