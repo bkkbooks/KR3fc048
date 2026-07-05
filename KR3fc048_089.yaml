@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 億三千六百六十八萬三千七百七十六為實從方一十七億二千五百六十萬二千八百一十六第一廉八千二百九十二萬六千八百一十六第二益廉二百二十二萬三百二第三益廉六萬二千一百六十五第四益廉七百一十四益隅二開五乘方得三十四商正實負方負廉負廉正廉正廉正隅正
-  hash: sha256:7c151789a4801fa3e2bf965ee5083b1c80ecf9ddf0da34833161c0131c7c1d66
+  text: 億三千六百六十八萬三千七百七十六爲實從方一十七億二千五百六十萬二千八百一十六第一廉八千二百九十二萬六千八百一十六第二益廉二百二十二萬三百二第三益廉六萬二千一百六十五第四益廉七百一十四益隅二開五乘方得三十四商正實負方負廉負廉正廉正廉正隅正
+  hash: sha256:c67d09880d341d3f299e7d744eaf3369be7fb28f39a3d15ce7deb00dfaa223ef
 metadata:
   title: 開方通釋
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc048.xml
-hash: sha256:2aeea6f74a4f2a3d6d80047eb72ea2da67da11e4e935fe65b47f698ceb469cdc
+hash: sha256:14171c9e2bbebbc1d923fed2167ff01a93c29debec72b44e0c30998a02e933a2

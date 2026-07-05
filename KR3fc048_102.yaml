@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 又尖田求積術草云四百六億四千二百五十六萬為實七十六萬三千二百為從上廉一為益隅開玲瓏翻法三乘方步法得八百四十步商正實負方空廉正廉空隅負
-  hash: sha256:4628fe8f9583196736f617cd5dc02d86267e5c89229a78b79cf1a97dacddb690
+  text: 又尖田求積術草云四百六億四千二百五十六萬爲實七十六萬三千二百爲從上廉一爲益隅開玲瓏翻法三乘方步法得八百四十步商正實負方空廉正廉空隅負
+  hash: sha256:0652b249692f6facf87fdcda45a84bac1d9ccc9df5b7ff558dad7e128e8a7062
 metadata:
   title: 開方通釋
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc048.xml
-hash: sha256:b0e6f0df7953200321a531398e8623a70487d1563a34a836b5fa0e2b39db0de3
+hash: sha256:250539bf82c2999546b3654bf0c02b78ac4e60d02e91d24cbc7dc5f9c25d5833

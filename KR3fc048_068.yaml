@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 甲乙丙丁為益隅乙戊丁己為實丙己為從方丙未為初商初商消從方為未己未己乘初商為子亥未己減積餘庚戌壬亥在原積故不為翻丁己為較大于初商則子丑未丁自
-  hash: sha256:caa1b8255774558847e96fc5c823dd2e0b18278a448cfc6f112a34394e5d6f57
+  text: 甲乙丙丁爲益隅乙戊丁己爲實丙己爲從方丙未爲初商初商消從方爲未己未己乘初商爲子亥未己減積餘庚戌壬亥在原積故不爲翻丁己爲較大于初商則子丑未丁自
+  hash: sha256:83dd73b883e4191e1b18b7a3a2c2c67aa69a1a05eec987c07edcc2f07b468a97
 metadata:
   title: 開方通釋
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc048.xml
-hash: sha256:5d056f41c27818779004046edfe01d1039ddf18bf223ff936d215c9b90056edb
+hash: sha256:ae043e86053100863f2819a4c0017e6f5bcb5c423c193b407f0a4ea52cedea61
