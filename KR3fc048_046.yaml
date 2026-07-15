@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 假如積九萬隅一開一乘方得幾何答曰得三百商實方隅商得實方隅得超一位式十右方廉隅定位式隅視商爲進退方廉隅雁行相次蓋爲九乘方則第八廉爲八乘方第七廉爲七乘方第六廉爲六乘方第五廉爲五乘方第四廉爲四乘方第三廉爲三乘方第二廉爲二乘方第
-  hash: sha256:c368bec8bfee23ba52f69bee4f7446a609cdd14e9c657cf2cd75268258288d23
+  text: 假如積九萬隅一開一乘方得幾何答曰得三百商實方隅商得實方隅得超一位式十右方廉隅定位式隅視商為進退方廉隅雁行相次蓋為九乘方則第八廉為八乘方第七廉為七乘方第六廉為六乘方第五廉為五乘方第四廉為四乘方第三廉為三乘方第二廉為二乘方第
+  hash: sha256:6cd094b42a8533f2d80e20593f77a1e99502bad94cb9b9e27bb96735d55ee8d3
 metadata:
   title: 開方通釋
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc048.xml
-hash: sha256:132123ce2ca478a3d6eea06856d90b988de719df854e69926e82e25737c5fdf9
+hash: sha256:b210d221fed0e3adc362ba07abb539f6fd2f172066fbfa169a414ec4dcad03f1
